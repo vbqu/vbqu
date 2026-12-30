@@ -6,11 +6,22 @@ I build tools for the little jobs between writing code and shipping a project. M
 
 The bouncing sprite is Ember. You can change its timing in [SheetLoop](https://github.com/vbqu/SheetLoop).
 
+## Featured · [Windows Optimizer 2.0](https://github.com/vbqu/Windows-Optimizer)
+
+Review desktop effects and power changes before applying them. Compare CPU and RAM readings and undo a batch. Unsigned Windows x64 preview, awaiting on-device validation.
+
 ## Pick a tool
 
 | I want to… | Project | Get it |
 | --- | --- | --- |
-| Review AI edits before they touch my files | [ForgeDesk](https://github.com/vbqu/ForgeDesk) | [Windows x64](https://github.com/vbqu/ForgeDesk/releases/tag/v0.1.0) |
+| Preview and undo Windows settings | [Windows-Optimizer](https://github.com/vbqu/Windows-Optimizer) | [ZIP](https://github.com/vbqu/Windows-Optimizer/archive/refs/heads/main.zip) |
+| Highlight screenshot differences | [BlinkDelta](https://github.com/vbqu/BlinkDelta) | [ZIP](https://github.com/vbqu/BlinkDelta/archive/refs/heads/main.zip) |
+| Merge Minecraft Java resource packs | [PackWeave](https://github.com/vbqu/PackWeave) | [ZIP](https://github.com/vbqu/PackWeave/archive/refs/heads/main.zip) |
+| Schedule a Discord event across time zones | [StampDock](https://github.com/vbqu/StampDock) | [ZIP](https://github.com/vbqu/StampDock/archive/refs/heads/main.zip) |
+| Check foreground and background contrast | [TintTuner](https://github.com/vbqu/TintTuner) | [ZIP](https://github.com/vbqu/TintTuner/archive/refs/heads/main.zip) |
+| Paste spreadsheet cells into Markdown | [GridQuill](https://github.com/vbqu/GridQuill) | [ZIP](https://github.com/vbqu/GridQuill/archive/refs/heads/main.zip) |
+| Infer TypeScript types from JSON | [TypeSprig](https://github.com/vbqu/TypeSprig) | [ZIP](https://github.com/vbqu/TypeSprig/archive/refs/heads/main.zip) |
+| Review AI edits before they touch my files | [ForgeDesk](https://github.com/vbqu/ForgeDesk) | [Windows x64](https://github.com/vbqu/ForgeDesk/raw/refs/heads/main/ForgeDeskSetup.zip) |
 | Turn inline diff notes into a Markdown checklist | [PatchBrief](https://github.com/vbqu/PatchBrief) | [ZIP](https://github.com/vbqu/PatchBrief/archive/refs/heads/main.zip) |
 | Catch missing images and wrong filename casing | [DocPathCheck](https://github.com/vbqu/DocPathCheck) | [Python CLI](https://github.com/vbqu/DocPathCheck#get-started) |
 | Turn Git history into a spinning record | [DevReplay](https://github.com/vbqu/DevReplay) | [ZIP](https://github.com/vbqu/DevReplay/archive/refs/heads/main.zip) |
